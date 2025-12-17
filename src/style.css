@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200...800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #fff;
+}
+
+body {
+  font-family: 'Manrope';
+  background-color: #000;
+}
+
+h1 {
+  font-size: 4rem;
+  font-weight: 500;
+  letter-spacing: -0.1rem;
+  line-height: 1;
+}
+
+a,
+p {
+  /* color: #fff; */
+  font-family: "Inter", sans-serif;
+  text-decoration: none;
+  font-size: 0.85rem;
+  font-weight: 400;
+  line-height: 1;
+  display: inline-block;
+}
+
+nav {
+  position: fixed;
+  width: 100%;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 2
+}
+
+.divLogo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo {
+  width: 2rem;
+}
+
+nav .nav-links {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100svh;
+  overflow: hidden;
+  border: 1px solid green;
+}
+
+/* .hero img#glassTexture{
+  display: none;
+} */
+
+.hero-content {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.hero-content h1 {
+  width: 60%;
+}
+
+@media (width < 1000px) {
+  .hero-content {
+    align-items: flex-start;
+    flex-direction: column-reverse;
+    gap: 1rem;
+
+  }
+
+  .hero-content h1 {
+    width: 100%;
+  }
+}
